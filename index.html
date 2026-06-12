@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Pre-Departure Checklist</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f7f9;
+      color: #1f2933;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #005eb8;
+      color: white;
+      padding: 24px 18px;
+      text-align: center;
+      position: relative;
+    }
+
+    .header-image {
+      position: absolute;
+      top: 10px;
+      right: 15px;
+      width: 90px;
+      height: 90px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 2px solid white;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.8rem;
+      padding-right: 85px;
+      padding-left: 85px;
+    }
+
+    header p {
+      margin: 8px 0 0;
+      font-size: 1rem;
+      padding-right: 85px;
+      padding-left: 85px;
+    }
+
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 18px;
+    }
+
+    section {
+      background: white;
+      margin-bottom: 18px;
+      padding: 18px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+
+    h2 {
+      color: #005eb8;
+      font-size: 1.3rem;
+      margin-top: 0;
+    }
+
+    .checklist-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 12px 0;
+      border-bottom: 1px solid #e5e7eb;
+      font-size: 1rem;
+    }
+
+    .checklist-item:last-child {
+      border-bottom: none;
+    }
+
+    .box {
+      font-size: 1.2rem;
+      color: #005eb8;
+      line-height: 1.4;
+    }
+
+    .note {
+      background: #eef8f1;
+      border-left: 5px solid #2e8540;
+      padding: 14px;
+      border-radius: 8px;
+      margin-top: 12px;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.85rem;
+      color: #6b7280;
+      padding: 20px;
+    }
+
+    @media (max-width: 480px) {
+      .header-image {
+        width: 65px;
+        height: 65px;
+        top: 8px;
+        right: 8px;
+      }
+
+      header h1 {
+        font-size: 1.5rem;
+        padding-right: 60px;
+        padding-left: 0;
+      }
+
+      header p {
+        padding-right: 60px;
+        padding-left: 0;
+      }
+
+      section {
+        padding: 16px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <img src="images/pre-departure-checklist.jpg"
+       alt="Driver Technician completing pre-departure checklist"
+       class="header-image">
+
+  <h1>Pre-Departure Checklist</h1>
+  <p>Practical guidance for newly appointed Driver Technicians</p>
+</header>
+
+<main>
+
+  <section>
+    <h2>Why This Matters</h2>
+    <p>
+      The pre-departure checklist helps Driver Technicians confirm that the vehicle, systems, equipment,
+      route information and daily checks are ready before leaving the depot. Completing these checks
+      reduces delays, avoids missed information and helps the working day start in a more organised way.
+    </p>
+  </section>
+
+  <section>
+    <h2>Before You Leave The Depot</h2>
+
+    <div class="checklist-item">
+      <span class="box">☐</span>
+      <span>Van Check completed</span>
+    </div>
+
+    <div class="checklist-item">
+      <span class="box">☐</span>
+      <span>TranZura checked/completed</span>
+    </div>
+
+    <div class="checklist-item">
+      <span class="box">☐</span>
+      <span>Complete Daily Routine Check Sheet</span>
+    </div>
+
+    <div class="checklist-item">
+      <span class="box">☐</span>
+      <span>Read Notes for all assigned calls</span>
+    </div>
+
+    <div class="checklist-item">
+      <span class="box">☐</span>
+      <span>Get Supplies for Jobs</span>
+    </div>
+
+    <div class="checklist-item">
+      <span class="box">☐</span>
+      <span>Scan Items onto vehicle</span>
+    </div>
+
+    <div class="checklist-item">
+      <span class="box">☐</span>
+      <span>Record Number of Calls</span>
+    </div>
+
+    <div class="checklist-item">
+      <span class="box">☐</span>
+      <span>Record Mileage Start</span>
+    </div>
+
+    <div class="note">
+      A few minutes spent checking the basics before leaving the depot can prevent delays,
+      missed information, scanner issues and unnecessary return trips later in the day.
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  Driver Technician Knowledgebase | Pre-Departure Checklist<br><br>
+  © GaryM 2026
+</footer>
+
+</body>
+</html>
